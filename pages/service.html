@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>ICANTravel</title>
+  </head>
+  <body>
+    <!-- HTML -->
+    <header>
+      <nav>
+        <a href="../">Trang chủ</a>
+        <a href="place.html">Điểm đến</a>
+        <a href="service.html" class="active">Dịch vụ</a>
+      </nav>
+    </header>
+    <main>
+      <div id="service">
+        <h2>Dịch vụ</h2>
+        <div id="service-content">
+          <div class="col">
+            <form id="service-form">
+              <label for="name-input">
+                <b>Tên đăng ký:</b>
+                <br />
+                <input type="text" id="name-input" required />
+              </label>
+              <label for="phone-input">
+                <b>Số điện thoại:</b>
+                <br />
+                <input type="text" id="phone-input" required />
+              </label>
+              <label for="email-input">
+                <b>Email cá nhân:</b>
+                <br />
+                <input type="email" id="email-input" required />
+              </label>
+              <label for="tour-select">
+                <b>Chọn tour:</b>
+                <br />
+                <select id="tour-select">
+                  <!-- <option value="P001">Hạ Long</option> -->
+                </select>
+              </label>
+              <label>
+                <b>Hình thức:</b>
+                <br />
+                <label>
+                  <input
+                    class="radio"
+                    name="mode"
+                    type="radio"
+                    value="personal"
+                    checked
+                  />
+                  Đi riêng
+                </label>
+                <label>
+                  <input
+                    class="radio"
+                    name="mode"
+                    type="radio"
+                    value="couple"
+                  />
+                  Đi ghép
+                </label>
+              </label>
+              <label>
+                <b>Thời gian:</b>
+                <br />
+                <label>
+                  <input
+                    class="radio"
+                    name="time"
+                    type="radio"
+                    value="1d"
+                    checked
+                  />
+                  Trong ngày
+                </label>
+                <br />
+                <label>
+                  <input class="radio" name="time" type="radio" value="2d1n" />
+                  2N1D
+                </label>
+                <br />
+                <label>
+                  <input class="radio" name="time" type="radio" value="3d1n" />
+                  3N1D
+                </label>
+              </label>
+              <input type="submit" class="btn" value="Đăng ký" />
+            </form>
+          </div>
+          <div class="col">
+            <img id="service-image" />
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      @ Phát triển bởi ICANTECH. All right reserved.<br />
+      SĐT: 0902 228 562<br />
+      Email: icantech.tvls@ican.vn
+    </footer>
+
+    <!-- Script -->
+    <script src="../utils/data.js"></script>
+    <script src="../utils/storage.js"></script>
+    <script src="../models/Place.js"></script>
+    <script src="../models/Service.js"></script>
+    <script src="../scripts/service.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+[
+  { "id": "P001", "name": "Hạ Long", "img": "P001.jpg" },
+  { "id": "P002", "name": "Cát Bà", "img": "P002.jpg" },
+  { "id": "P003", "name": "Hội An", "img": "P003.jpg" },
+  { "id": "P004", "name": "Nha Trang", "img": "P004.jpg" },
+  { "id": "P005", "name": "Phong Nha", "img": "P005.jpg" },
+  { "id": "P006", "name": "Tây Nguyên", "img": "P006.jpg" }
+]
